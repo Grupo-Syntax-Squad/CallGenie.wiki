@@ -14,7 +14,9 @@ Welcome to the CallGenie system user manual! This document is intended to inform
 <br>
 <br>
 <div align="center" id=topo>
+
 <span id="portugues">
+
 <span id="introducao">
 
 # Introdução:
@@ -59,6 +61,7 @@ Agora, já com o cadastro realizado, você finalmente pode logar no sistema, cli
 <hr>
 
 <div align="center">
+
 <span id="chamados">
 
 # Chamados:
