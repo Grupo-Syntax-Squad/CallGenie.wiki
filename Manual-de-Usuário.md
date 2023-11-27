@@ -137,6 +137,8 @@ Para visualizar a resposta do chamado basta clicar, na sua dashboard, sobre o ch
 
 <hr>
 
+<span id='dashboard'>
+
 # Alterar Dados:
 Para alterar seus dados, basta clicar, na sua dashboard, no ícone de uma pessoa ao lado do texto "OLÁ, SEU NOME". Você será redirecionado para uma página de alteração de dados, informe os dados que deseja alterar os inserindo nos seus respectivos campos, depois confirme com sua senha atual e confirme novamente um pop-up de confirmação da sua ação.
 
