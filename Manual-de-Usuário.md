@@ -6,7 +6,7 @@ Bem-vindo(a) ao manual de usuário do sistema CallGenie! Este documento tem por 
 
 <br>
 
-**CASO TENHA DÚVIDAS, SUGESTÕES OU PRECISE DE AUXILIO ENVIE UM E-MAIL APRA: adm@callneie.com.br**
+**CASO TENHA DÚVIDAS, SUGESTÕES OU PRECISE DE AUXILIO ENVIE UM E-MAIL APRA: adm@callgenie.com.br**
 
 <br>
 
