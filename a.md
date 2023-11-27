@@ -107,8 +107,52 @@ Ao criar um chamado busque sempre ser objetivo e claro, informe um título, uma 
 → [Voltar ao topo](#topo)
 
 <hr>
+
+<span id="prioridade">
+
+## Prioridade do Chamado:
+
+Ao criar um chamado, você deverá atribuir um nível de prioridade para o mesmo.
+
+***Qual prioridade escolher?***
+
+Recomendamos que para obter informações sobre equipamentos, serviços ou produtos. A prioridade seja baixa. 
+
+Para problemas técnicos sem que interfiram negativamente o cliente, a prioridade deve ser média. 
+
+Para problemas técnicos que minimamente, interfiram negativamente o cliente, a prioridade deve ser alta. 
+
+Para problemas técnicos urgentes que estejam afetando o funcionamento de sua empresa, a prioridade deve ser urgente
+
+
+→ [Voltar ao topo](#topo)
+
 ***
 
+
+<span id="excluir">
+
+## Como excluir um Chamado:
+
+***Atenção: os chamados excluídos, são apagados do nosso banco de dados, sendo assim será impossível desfazer tal operação. Tenha cuidado ao realizar tal operação.***
+
+Caso haja um chamado que deseja excluir, você deve entrar na pagina "/chamados" e selecionar no checkbox os chamados que deseja excluir, e clicar no botão "Deletar chamado".
+Após isso surgirá um pop-up na tela perguntando se você deseja realmente excluir estes chamados, te dando a opção de deleta-los ao clicar em "sim" ou de manter ele como está ao clicar em "não".
+
+***lembre-se:*** Somente quem criou o chamado e o administrador podem excluir um chamados. Portanto se um suporte precisar deletar algum chamado, ele deve contatar seu administrador para que ele tome as medidas cabíveis. 
+
+→ [Voltar ao topo](#topo)
+
+***
+
+<span id="responder">
+
+## Como responder um Chamado:
+
+para entrar na página de respostas o suporte deve clicar no titulo do chamado, que o levará para uma página onde mais detalhes do chamados são exibidas.
+Nesta pagina clicando em responder chamado, o chamado será atribuído ao suporte e habilitar um campo de texto onde o suporte irá responder o cliente, descrevendo a resolução do problema, ou lhe pedindo mais informações para que o mesmo possa atender o chamado.
+
+após o suporte escrever a resposta, deve clicar em "enviar", e então a resposta é enviada para o cliente.
 
 
 
