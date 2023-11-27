@@ -33,11 +33,12 @@ Nós da equipe SyntaxSquad agradecemos por escolher utilizar o CallGenie™, nos
 <span id="cadastro">
 
 # Cadastro no Sistema:
-Ao entrar no sistema, você poderá realizar o seu cadastro clicando no botão: "Realizar Cadastro" ou "cadastrar-se". Ambas as opções irão levar você para uma tela de formulário, basta inserir os seus dados e pronto, você está cadastrado no CallGenie!
+Ao entrar no sistema, você poderá realizar o seu cadastro clicando no botão: "CADASTRE-SE" ou "Cadastrar". Ambas as opções irão levar você para uma tela de formulário, basta inserir os seus dados e pronto, você está cadastrado no CallGenie!
 
---inserir vídeo de cadastro
+> ![cadastro1](https://github.com/Grupo-Syntax-Squad/CallGenie/assets/125401155/0385c9f2-8b6b-43d9-8006-03003c31f647)
+vídeo exemplo de cadastro 
 
-> OBS: o cadastro de suportes é feito por um Admin do sistema, caso você seja um suporte, basta entrar em contato com um Admin para que seu cadastro seja feito. 
+> **OBS: o cadastro de suportes é feito por um Admin do sistema, caso você seja um suporte, basta entrar em contato com um Admin para que seu cadastro seja feito.** 
 
 → [Voltar ao topo](#topo)
 
@@ -46,10 +47,11 @@ Ao entrar no sistema, você poderá realizar o seu cadastro clicando no botão: 
 <span id="login">
 
 # Login no Sistema:
-Agora, já com o cadastro realizado, você finalmente pode logar no sistema, clique na opção de "Login" disponível no início do sistema ou na própria aba de cadastro. Em seguida informe seu CPF e a senha da sua conta, por fim, clique no botão de login e você entrará logado no sistema!
+Agora, já com o cadastro realizado, você finalmente pode logar no sistema, clique na opção de "Login" disponível no início do sistema ou na própria aba de cadastro. Em seguida informe seu CPF e a senha da sua conta, por fim, clique no botão de "Entrar" e você entrará logado no sistema!
 
---inserir vídeo de login opção1
---inserir vídeo de login opção2
+> ![login](https://github.com/Grupo-Syntax-Squad/CallGenie/assets/125401155/8e6e4af8-e295-4098-854e-e57f54ac069f)
+vídeo exemplo de login
+
 
 > OBS: caso você não lembre sua senha, entre em contato com o e-mail disponível no canal de FAQ, informe seu CPF, telefone e nome. Sua senha será enviada por e-mail após solicitação e contato.
 
